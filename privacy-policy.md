@@ -7,7 +7,7 @@ permalink: /privacy-policy
 # Privacy Policy
 
 **Nūr — Qur'an learning for the whole family**
-**Last updated: 25 October 2026**
+**Last updated: 28 November 2026**
 
 The [French version](fr/politique-de-confidentialite) of this policy is the reference. This English text is a faithful copy of it.
 
@@ -69,10 +69,9 @@ or never.
 | Your email address | To identify your account and let you sign back in | Supabase |
 | Your password | To protect the account. We never see it — it is hashed by our authentication provider before storage | Supabase |
 
-If you sign in with Apple or Google instead, we receive whatever that provider
-tells us — normally an email address and an account identifier. If you use
-Apple's **Hide My Email**, we receive a relay address and never your real one.
-We do not receive your password from either.
+If you sign in with Apple or Google instead, we receive what that provider sends us. Apple sends an email address and an account identifier. Google also sends the name on your Google account and the address of its profile picture: Supabase keeps them with your account, and Nūr never uses them. If you use Apple's **Hide My Email**, we receive a relay address and never your real one. We do not receive your password from either.
+
+If you sign in with Apple, we also keep a token Apple gives us, somewhere the app cannot read. It has one use: when you delete your account, we hand it back to Apple so that Nūr leaves your "Sign in with Apple" list. It is deleted with your account.
 
 ### 3.2 Your family's plan — only if you have an account
 
@@ -101,11 +100,7 @@ party, not anywhere.** They are written to the app's private storage on your
 phone and stay there. Our database has no table, column or storage bucket that
 could hold one, by design and on purpose.
 
-The single exception is you: a parent, behind the parent PIN, can save a
-recording to their own phone or send it onward using their phone's share sheet,
-to a destination they choose. That is a parent deciding about a voice in their own
-household. Nothing is attached automatically, and no learner's name appears
-in a shared file unless you type one.
+In Settings, on a learner's page, you can listen to their recordings again and choose to keep some. The ones you do not keep are erased after 30 days. All of them stay on this phone.
 
 The consequence is real and we accept it: **a lost, reset or replaced phone
 loses every recording permanently.** Restoring your account brings back
@@ -113,9 +108,7 @@ progress, never audio.
 
 ### 3.4 Reminders
 
-The daily practice reminder is scheduled **by your phone, on your phone**. There
-is no push server, no device token sent to us, and no record anywhere of whether
-you opened it. Turning it on tells us nothing, because nothing is sent.
+The daily practice reminder, and the one that tells you 2 days before a free trial ends, are scheduled **by your phone, on your phone**. There is no push server, no device token sent to us, and no record anywhere of whether you opened them. Turning them on tells us nothing, because nothing is sent.
 
 ### 3.5 Crash reports
 
@@ -125,7 +118,7 @@ reports carry the error, the line of code, the app version and the device model.
 They are **scrubbed of user identifiers**: no email address, no account
 identifier, no learner name, no recording, and nothing a learner typed or said.
 Alongside them, the app keeps simple counters on your own device, which you can
-see in your parent dashboard and which are not transmitted.
+see in Settings and which are not transmitted.
 
 Our crash reporting provider is Sentry.
 
@@ -134,9 +127,13 @@ Our crash reporting provider is Sentry.
 If you subscribe, the payment is handled entirely by **Apple's App Store or
 Google Play**. We never see your card, your billing address or your full name.
 We receive confirmation that a subscription is active, through RevenueCat, which
-manages subscription state for us.
+manages subscription state for us. If you have an account, RevenueCat files that subscription under your account's identifier, so it follows you to another phone.
 
 Nothing else is ever sold inside the app.
+
+### 3.7 App updates
+
+Each time it opens, the app asks Expo whether an update exists. The request carries an id drawn at random when the app was installed, your phone's operating system and the app's version. If the app crashed while starting, the next request also carries the text of that error. It says nothing about you or your household.
 
 ---
 
@@ -169,9 +166,7 @@ Nūr is built for families and is designed so that a child can use it without a
 service ever learning who they are.
 
 **No child ever has an account.** A learner is a profile inside their parent's
-household, not a login. Only a parent can create an account, and only a parent
-can reach the settings, the recordings and the account controls — those sit
-behind a parent PIN.
+household, not a login. Only a parent can create an account. A family can lock the settings, the recordings and the account controls with a PIN, which it switches on in Settings.
 
 **A parent provides the only information about a child, and it is minimal:** a
 first name and an age. We ask for an age because the app changes how it teaches
@@ -212,10 +207,12 @@ We use a small number of processors, and we use them for one job each.
 
 | Processor | What they do | What they receive |
 |---|---|---|
-| **Supabase** | Authentication and the database holding your family's plan | Email address, hashed password, the plan document in section 3.2 |
+| **Supabase** | Authentication and the database holding your family's plan | Email address, hashed password, the plan document in section 3.2, and with Google sign-in the name and picture address of your Google account |
 | **Sentry** | Crash reports | Technical crash data, scrubbed of identifiers |
-| **RevenueCat** | Subscription status | An anonymous subscriber identifier and the store's purchase receipt |
-| **Apple / Google** | Payment, and sign-in if you choose it | Whatever their own terms describe; we never see payment details |
+| **RevenueCat** | Subscription status | A subscriber identifier, anonymous or your account's if you have one, and the store's purchase receipt |
+| **Resend** | Sending the code that lets you choose a new password | Your email address and the code, only when you ask for one |
+| **Expo** | App updates | A random installation id, the phone's operating system, the app's version and, after a crash at start-up, the error's text |
+| **Apple / Google** | Payment, sign-in if you choose it, and cancelling that sign-in when you delete your account | Whatever their own terms describe; we never see payment details |
 
 We do not give your data to anyone else. We would disclose it if compelled by a
 valid legal order, and we would tell you unless prohibited from doing so.
@@ -228,28 +225,25 @@ Your account and your family's plan are stored on Supabase's infrastructure.
 Recordings are stored only on your own device.
 
 We keep your account and its plan **for as long as your account exists**. When
-you delete your account, both are deleted (section 9). Crash reports are kept by
-Sentry for a limited retention window and then discarded.
+you delete your account, both are deleted (section 9). Two things stay, because neither can lead back to you: crash reports, which Sentry keeps for a limited time and then discards; and your subscription status at RevenueCat, under an identifier that no longer points to any account (write to us with your purchase receipt and we will have it erased).
 
 ---
 
 ## 9. Your rights, and how to use them
 
-**Deletion, without asking us.** Nūr has account deletion built in. Open the
-parent area, go to your account, and choose to delete it. This removes your
+**Deletion, without asking us.** Nūr has account deletion built in. In the
+Profile tab, open Settings, go to your account, and choose to delete it. This removes your
 account and your family's plan from our database, and wipes everything on the
 device including recordings. It cannot be undone. If your household never made
-an account, the same control still wipes the device.
+an account, the same control still wipes the device. This is the main way. Without the app, you can also ask for deletion by email (below), from your account's address.
 
 Two things worth knowing before you use it:
 
 - **If you are signed out but your family's plan was once saved to an account,
   we will ask you to sign in first.** We could empty your phone without it, but
   then our copy would still be there and we would have told you otherwise.
-- **Deleting your account does not cancel a subscription.** Apple and Google
-  bill you, not us, so a subscription has to be cancelled in your Apple or
-  Google account settings. We cannot do it for you and deleting your account
-  will not do it either.
+- **Deleting your account does not cancel a subscription.** Apple or Google
+  bills you, not us. Cancel it first: on Android, in the Google Play app, Payments & subscriptions, then Subscriptions; on iPhone, in Settings, your name, then Subscriptions. We cannot do it for you.
 
 You also have the right to **access** the information we hold, to have it
 **corrected**, to have it **exported** in a portable form, to **object** to

@@ -8,7 +8,7 @@ lang: fr
 # Politique de confidentialité
 
 **Nūr — apprendre le Coran, pour toute la famille**
-**Dernière mise à jour : 25 octobre 2026**
+**Dernière mise à jour : 28 novembre 2026**
 
 Ce texte français est la version de référence. La [version anglaise](../privacy-policy) en est une traduction fidèle.
 
@@ -57,7 +57,9 @@ Un compte existe pour une seule raison : permettre à un nouveau téléphone de
 | Ton adresse e-mail | Identifier ton compte et te permettre de te reconnecter | Supabase |
 | Ton mot de passe | Protéger le compte. Nous ne le voyons jamais : notre fournisseur d’authentification le hache avant de le stocker | Supabase |
 
-Si tu te connectes plutôt avec Apple ou Google, nous recevons ce que ce fournisseur nous transmet : en général une adresse e-mail et un identifiant de compte. Si tu utilises **Masquer mon adresse e-mail** d’Apple, nous recevons une adresse relais, jamais ta vraie adresse. Ni l’un ni l’autre ne nous transmet ton mot de passe.
+Si tu te connectes plutôt avec Apple ou Google, nous recevons ce que ce fournisseur nous transmet. Apple nous transmet une adresse e-mail et un identifiant de compte. Google nous transmet aussi le nom de ton compte Google et l’adresse de sa photo de profil : Supabase les garde avec ton compte, et Nūr ne s’en sert jamais. Si tu utilises **Masquer mon adresse e-mail** d’Apple, nous recevons une adresse relais, jamais ta vraie adresse. Ni l’un ni l’autre ne nous transmet ton mot de passe.
+
+Si tu te connectes avec Apple, nous gardons aussi un jeton qu’Apple nous remet, dans un endroit que l’appli ne peut pas lire. Il ne sert qu’à une chose : quand tu supprimes ton compte, nous le renvoyons à Apple pour que Nūr disparaisse de ta liste « Se connecter avec Apple ». Il est effacé avec ton compte.
 
 ### 3.2 Le plan de ton foyer — seulement si tu as un compte
 
@@ -81,27 +83,31 @@ Quand un apprenant récite, Nūr peut enregistrer sa voix pour qu’un parent pu
 
 **Ces enregistrements ne sont jamais envoyés : ni à nos serveurs, ni à un tiers, nulle part.** Ils sont écrits dans l’espace privé de l’appli sur ton téléphone, et ils y restent. Notre base de données n’a aucune table, aucune colonne et aucun espace de stockage qui pourrait en contenir un. C’est voulu, et c’est ainsi qu’elle est construite.
 
-La seule exception, c’est toi : un parent, derrière le code PIN, peut garder une copie d’un enregistrement sur son propre téléphone, ou l’envoyer avec le menu de partage du téléphone, vers la destination de son choix. C’est un parent qui décide, pour une voix de son propre foyer. Rien n’est joint automatiquement, et aucun prénom d’apprenant n’apparaît dans un fichier partagé, sauf si tu le tapes.
+Dans les Réglages, sur la page d’un apprenant, tu peux réécouter ses enregistrements et choisir d’en garder. Ceux que tu ne gardes pas sont effacés au bout de 30 jours. Tous restent sur ce téléphone.
 
 La conséquence est réelle et nous l’assumons : **un téléphone perdu, réinitialisé ou remplacé perd tous ses enregistrements, définitivement.** Restaurer ton compte ramène la progression, jamais l’audio.
 
 ### 3.4 Les rappels
 
-Le rappel quotidien est programmé **par ton téléphone, sur ton téléphone**. Il n’y a pas de serveur de notifications, aucun identifiant d’appareil ne nous est envoyé, et rien n’indique nulle part si tu l’as ouvert. L’activer ne nous apprend rien, puisque rien n’est envoyé.
+Le rappel quotidien, et celui qui te prévient 2 jours avant la fin d’un essai gratuit, sont programmés **par ton téléphone, sur ton téléphone**. Il n’y a pas de serveur de notifications, aucun identifiant d’appareil ne nous est envoyé, et rien n’indique nulle part si tu les as ouverts. Les activer ne nous apprend rien, puisque rien n’est envoyé.
 
 ### 3.5 Les rapports de plantage
 
 Si l’appli plante, nous recevons un rapport technique pour pouvoir corriger le problème. Ces rapports contiennent l’erreur, la ligne de code, la version de l’appli et le modèle de l’appareil.
 
-Ils sont **débarrassés des identifiants de l’utilisateur** : pas d’adresse e-mail, pas d’identifiant de compte, pas de prénom d’apprenant, pas d’enregistrement, et rien de ce qu’un apprenant a tapé ou dit. À côté, l’appli tient de simples compteurs sur ton propre appareil ; tu peux les voir dans ton Espace parent, et ils ne sont pas transmis.
+Ils sont **débarrassés des identifiants de l’utilisateur** : pas d’adresse e-mail, pas d’identifiant de compte, pas de prénom d’apprenant, pas d’enregistrement, et rien de ce qu’un apprenant a tapé ou dit. À côté, l’appli tient de simples compteurs sur ton propre appareil ; tu peux les voir dans les Réglages, et ils ne sont pas transmis.
 
 Notre prestataire de rapports de plantage est Sentry.
 
 ### 3.6 Les abonnements
 
-Si tu t’abonnes, le paiement est entièrement géré par **l’App Store d’Apple ou Google Play**. Nous ne voyons jamais ta carte, ton adresse de facturation ni ton nom complet. Nous recevons la confirmation qu’un abonnement est actif, par RevenueCat, qui gère l’état des abonnements pour nous.
+Si tu t’abonnes, le paiement est entièrement géré par **l’App Store d’Apple ou Google Play**. Nous ne voyons jamais ta carte, ton adresse de facturation ni ton nom complet. Nous recevons la confirmation qu’un abonnement est actif, par RevenueCat, qui gère l’état des abonnements pour nous. Si tu as un compte, RevenueCat range cet abonnement sous l’identifiant de ton compte, pour qu’il te suive sur un autre téléphone.
 
 Rien d’autre n’est jamais vendu dans l’appli.
+
+### 3.7 Les mises à jour de l’appli
+
+À chaque lancement, l’appli demande à Expo s’il existe une mise à jour. La demande contient un identifiant tiré au hasard à l’installation, le système de ton téléphone et la version de l’appli. Si l’appli a planté au démarrage, la demande suivante contient aussi le texte de cette erreur. Elle ne dit rien de toi ni de ton foyer.
 
 ---
 
@@ -122,7 +128,7 @@ Cette liste compte autant que la précédente.
 
 Nūr est fait pour les familles, et conçu pour qu’un enfant puisse l’utiliser sans qu’aucun service n’apprenne jamais qui il est.
 
-**Un enfant n’a jamais de compte.** Un apprenant est un profil dans le foyer de son parent, pas un identifiant de connexion. Seul un parent peut créer un compte, et seul un parent peut atteindre les réglages, les enregistrements et les commandes du compte : ils sont derrière un code PIN de parent.
+**Un enfant n’a jamais de compte.** Un apprenant est un profil dans le foyer de son parent, pas un identifiant de connexion. Seul un parent peut créer un compte. Une famille peut verrouiller les réglages, les enregistrements et les commandes du compte par un code PIN, qu’elle active dans les Réglages.
 
 **Un parent fournit la seule information sur un enfant, et elle est minimale :** un prénom et un âge. Nous demandons l’âge parce que l’appli n’enseigne pas et ne parle pas de la même façon à quelqu’un de quatre ans et à un adulte, et non pour établir le profil de qui que ce soit. Nous ne demandons jamais à un enfant une adresse e-mail, un numéro de téléphone, une photo, un nom de famille, ni rien qui puisse l’identifier en dehors de l’appli.
 
@@ -153,10 +159,12 @@ Nous faisons appel à un petit nombre de sous-traitants, chacun pour une seule t
 
 | Sous-traitant | Ce qu’il fait | Ce qu’il reçoit |
 |---|---|---|
-| **Supabase** | L’authentification, et la base de données qui contient le plan de ton foyer | L’adresse e-mail, le mot de passe haché, le document du plan décrit à la section 3.2 |
+| **Supabase** | L’authentification, et la base de données qui contient le plan de ton foyer | L’adresse e-mail, le mot de passe haché, le document du plan décrit à la section 3.2, et avec la connexion Google le nom et l’adresse de la photo de ton compte Google |
 | **Sentry** | Les rapports de plantage | Des données techniques de plantage, débarrassées de tout identifiant |
-| **RevenueCat** | L’état de l’abonnement | Un identifiant d’abonné anonyme et le reçu d’achat de la boutique |
-| **Apple / Google** | Le paiement, et la connexion si tu la choisis | Ce que leurs propres conditions décrivent ; nous ne voyons jamais les données de paiement |
+| **RevenueCat** | L’état de l’abonnement | Un identifiant d’abonné, anonyme ou celui de ton compte si tu en as un, et le reçu d’achat de la boutique |
+| **Resend** | L’envoi du code qui te permet de choisir un nouveau mot de passe | Ton adresse e-mail et le code, seulement quand tu en demandes un |
+| **Expo** | Les mises à jour de l’appli | Un identifiant d’installation tiré au hasard, le système du téléphone, la version de l’appli et, après un plantage au démarrage, le texte de l’erreur |
+| **Apple / Google** | Le paiement, la connexion si tu la choisis, et l’annulation de cette connexion quand tu supprimes ton compte | Ce que leurs propres conditions décrivent ; nous ne voyons jamais les données de paiement |
 
 Nous ne donnons tes données à personne d’autre. Nous les communiquerions si une décision de justice valable nous y obligeait, et nous te préviendrions, sauf si cela nous était interdit.
 
@@ -166,18 +174,18 @@ Nous ne donnons tes données à personne d’autre. Nous les communiquerions si 
 
 Ton compte et le plan de ton foyer sont stockés sur l’infrastructure de Supabase. Les enregistrements ne sont stockés que sur ton propre appareil.
 
-Nous gardons ton compte et son plan **aussi longtemps que ton compte existe**. Quand tu supprimes ton compte, les deux sont effacés (section 9). Sentry garde les rapports de plantage pendant une durée limitée, puis les supprime.
+Nous gardons ton compte et son plan **aussi longtemps que ton compte existe**. Quand tu supprimes ton compte, les deux sont effacés (section 9). Deux choses restent, parce qu’aucune ne permet de te retrouver : les rapports de plantage, que Sentry garde pendant une durée limitée puis supprime ; et l’état de ton abonnement chez RevenueCat, sous un identifiant qui ne renvoie plus à aucun compte (écris-nous avec ton reçu d’achat et nous le ferons effacer).
 
 ---
 
 ## 9. Tes droits, et comment les exercer
 
-**L’effacement, sans rien nous demander.** La suppression du compte est intégrée à Nūr. Ouvre l’Espace parent, va dans ton compte, et choisis de le fermer. Cela supprime ton compte et le plan de ton foyer de notre base de données, et efface tout sur l’appareil, enregistrements compris. C’est irréversible. Si ton foyer n’a jamais créé de compte, la même commande efface quand même l’appareil.
+**L’effacement, sans rien nous demander.** La suppression du compte est intégrée à Nūr. Dans l’onglet Profil, ouvre les Réglages, va dans ton compte, et choisis de le fermer. Cela supprime ton compte et le plan de ton foyer de notre base de données, et efface tout sur l’appareil, enregistrements compris. C’est irréversible. Si ton foyer n’a jamais créé de compte, la même commande efface quand même l’appareil. C’est le chemin principal. Sans l’appli, tu peux aussi demander la suppression par e-mail (plus bas), depuis l’adresse de ton compte.
 
 Deux choses à savoir avant de l’utiliser :
 
 - **Si ta session est fermée, mais que le plan de ton foyer a déjà été enregistré sur un compte, nous te demanderons d’abord de te connecter.** Nous pourrions vider ton téléphone sans cela, mais notre copie existerait encore, et nous t’aurions dit le contraire.
-- **Supprimer ton compte n’annule pas un abonnement.** C’est Apple ou Google qui te facture, pas nous : un abonnement se résilie dans les réglages de ton compte Apple ou Google. Nous ne pouvons pas le faire à ta place, et supprimer ton compte ne le fera pas non plus.
+- **Supprimer ton compte n’annule pas un abonnement.** C’est Apple ou Google qui te facture, pas nous. Résilie-le d’abord : sur Android, dans l’app Google Play, Paiements et abonnements, puis Abonnements ; sur iPhone, dans Réglages, ton nom, puis Abonnements. Nous ne pouvons pas le faire à ta place.
 
 Tu as aussi le droit d’**accéder** aux informations que nous détenons, de les faire **rectifier**, de les **exporter** dans un format portable, de t’**opposer** à un traitement fondé sur l’intérêt légitime, et de **porter réclamation** auprès de ton autorité de protection des données : dans l’Union européenne, ton autorité nationale ; au Royaume-Uni, l’Information Commissioner’s Office.
 

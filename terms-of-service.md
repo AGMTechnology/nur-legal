@@ -7,7 +7,7 @@ permalink: /terms-of-service
 # Terms of Service
 
 **Nūr — Qur'an learning for the whole family**
-**Last updated: 25 October 2026**
+**Last updated: 28 November 2026**
 
 The [French version](fr/conditions-d-utilisation) of these Terms is the reference. This English text is a faithful copy of it.
 
@@ -42,8 +42,7 @@ You must be **18, or the age of majority where you live**, to create an account
 and to agree to these Terms.
 
 Children use Nūr **under a parent's or guardian's account and supervision**. A
-child cannot create an account, cannot subscribe, and cannot reach the account
-or settings, which sit behind a parent PIN. If you set up Nūr for a child, you
+child cannot create an account or subscribe. To keep a child out of the account and the settings, a family switches on a PIN in Settings. If you set up Nūr for a child, you
 confirm that you hold parental responsibility for them and you agree to these
 Terms on their behalf.
 
@@ -131,8 +130,7 @@ are never uploaded to us (see the [Privacy Policy](privacy-policy), section
 3.3). We claim no licence over them, because we never receive them.
 
 Because they live only on your phone, **losing, resetting or replacing the phone
-loses them permanently.** If a recording matters to you, save it out of the app
-using the parent controls.
+loses them permanently.** In Settings, you can keep a recording so it is not erased after 30 days. It stays on this phone.
 
 ---
 
@@ -166,7 +164,7 @@ any right over it.
 
 ## 10. Deleting your account
 
-You can delete your account from inside the app, in the parent area. Doing so
+You can delete your account from inside the app: in the Profile tab, open Settings, then your account. Doing so
 removes your account and your family's plan from our servers, and wipes
 everything on the device including recordings.
 

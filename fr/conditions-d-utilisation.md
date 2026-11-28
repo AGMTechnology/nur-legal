@@ -8,7 +8,7 @@ lang: fr
 # Conditions d’utilisation
 
 **Nūr — apprendre le Coran, pour toute la famille**
-**Dernière mise à jour : 25 octobre 2026**
+**Dernière mise à jour : 28 novembre 2026**
 
 Ce texte français est la version de référence. La [version anglaise](../terms-of-service) en est une traduction fidèle.
 
@@ -36,7 +36,7 @@ Notre [Politique de confidentialité](politique-de-confidentialite) fait partie 
 
 Tu dois avoir **18 ans, ou l’âge de la majorité là où tu vis**, pour créer un compte et accepter ces Conditions.
 
-Les enfants utilisent Nūr **dans le compte et sous la surveillance d’un parent ou d’un tuteur**. Un enfant ne peut pas créer de compte, ne peut pas s’abonner, et ne peut pas atteindre le compte ni les réglages, qui sont derrière un code PIN de parent. Si tu installes Nūr pour un enfant, tu confirmes que tu exerces l’autorité parentale à son égard, et tu acceptes ces Conditions en son nom.
+Les enfants utilisent Nūr **dans le compte et sous la surveillance d’un parent ou d’un tuteur**. Un enfant ne peut pas créer de compte ni s’abonner. Pour qu’un enfant n’atteigne pas le compte ni les réglages, une famille active un code PIN dans les Réglages. Si tu installes Nūr pour un enfant, tu confirmes que tu exerces l’autorité parentale à son égard, et tu acceptes ces Conditions en son nom.
 
 ---
 
@@ -96,7 +96,7 @@ Quand l’appli te montre comment un apprenant progresse, c’est notre meilleur
 
 Les enregistrements d’un apprenant t’appartiennent. Ils sont stockés sur ton propre appareil et ne nous sont jamais envoyés (voir la [Politique de confidentialité](politique-de-confidentialite), section 3.3). Nous ne revendiquons aucune licence sur eux, puisque nous ne les recevons jamais.
 
-Comme ils ne vivent que sur ton téléphone, **perdre, réinitialiser ou remplacer le téléphone les fait disparaître définitivement.** Si un enregistrement compte pour toi, garde-en une copie hors de l’appli avec les commandes de l’Espace parent.
+Comme ils ne vivent que sur ton téléphone, **perdre, réinitialiser ou remplacer le téléphone les fait disparaître définitivement.** Dans les Réglages, tu peux garder un enregistrement pour qu’il ne soit pas effacé au bout de 30 jours. Il reste sur ce téléphone.
 
 ---
 
@@ -124,7 +124,7 @@ Le texte du Coran lui-même n’appartient à personne et appartient à tous. Ri
 
 ## 10. Supprimer ton compte
 
-Tu peux supprimer ton compte depuis l’appli, dans l’Espace parent. Cela supprime ton compte et le plan de ta famille de nos serveurs, et efface tout sur l’appareil, enregistrements compris.
+Tu peux supprimer ton compte depuis l’appli : dans l’onglet Profil, ouvre les Réglages, puis ton compte. Cela supprime ton compte et le plan de ta famille de nos serveurs, et efface tout sur l’appareil, enregistrements compris.
 
 **C’est irréversible**, et nous n’avons aucune sauvegarde à restaurer. Prends le temps d’y réfléchir.
 
