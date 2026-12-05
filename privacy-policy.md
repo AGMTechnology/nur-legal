@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Privacy Policy - Nūr
+title: Privacy Policy - Sefyr
 permalink: /privacy-policy
 ---
 
 # Privacy Policy
 
-**Nūr — Qur'an learning for the whole family**
+**Sefyr — Qur'an learning for the whole family**
 **Last updated: 28 November 2026**
 
 The [French version](fr/politique-de-confidentialite) of this policy is the reference. This English text is a faithful copy of it.
@@ -15,13 +15,13 @@ The [French version](fr/politique-de-confidentialite) of this policy is the refe
 
 ## The short version
 
-- **Nūr works without an account.** You can install it, set up your family and
+- **Sefyr works without an account.** You can install it, set up your family and
   learn for as long as you like without giving us anything at all.
 - **Recordings never leave your phone.** Not to us, not to anyone.
   They are stored in the app's private storage on your device and are never
   uploaded.
 - **A child never gets an account.** Only a parent does. Everything about a
-  child that Nūr holds was typed in by their parent: a first name and an age.
+  child that Sefyr holds was typed in by their parent: a first name and an age.
 - **No ads. No advertising identifiers. No behavioural tracking of children.**
   We do not use analytics products that profile people, and we never will for
   children.
@@ -34,7 +34,7 @@ The rest of this document is the detail behind those five sentences.
 
 ## 1. Who we are
 
-Nūr is made by AGM Technology ("we", "us"). For anything in this policy,
+Sefyr is made by AGM Technology ("we", "us"). For anything in this policy,
 including a request to delete your data, write to
 **[ahmed.agoummadane@gmail.com](mailto:ahmed.agoummadane@gmail.com)**.
 
@@ -43,9 +43,9 @@ data controller for the information described below.
 
 ---
 
-## 2. Nūr works without an account
+## 2. Sefyr works without an account
 
-This matters enough to be its own section. Nūr is offline-first: your family's
+This matters enough to be its own section. Sefyr is offline-first: your family's
 progress lives on your phone, and the app is complete without a server.
 
 If you never create an account:
@@ -69,9 +69,9 @@ or never.
 | Your email address | To identify your account and let you sign back in | Supabase |
 | Your password | To protect the account. We never see it — it is hashed by our authentication provider before storage | Supabase |
 
-If you sign in with Apple or Google instead, we receive what that provider sends us. Apple sends an email address and an account identifier. Google also sends the name on your Google account and the address of its profile picture: Supabase keeps them with your account, and Nūr never uses them. If you use Apple's **Hide My Email**, we receive a relay address and never your real one. We do not receive your password from either.
+If you sign in with Apple or Google instead, we receive what that provider sends us. Apple sends an email address and an account identifier. Google also sends the name on your Google account and the address of its profile picture: Supabase keeps them with your account, and Sefyr never uses them. If you use Apple's **Hide My Email**, we receive a relay address and never your real one. We do not receive your password from either.
 
-If you sign in with Apple, we also keep a token Apple gives us, somewhere the app cannot read. It has one use: when you delete your account, we hand it back to Apple so that Nūr leaves your "Sign in with Apple" list. It is deleted with your account.
+If you sign in with Apple, we also keep a token Apple gives us, somewhere the app cannot read. It has one use: when you delete your account, we hand it back to Apple so that Sefyr leaves your "Sign in with Apple" list. It is deleted with your account.
 
 ### 3.2 Your family's plan — only if you have an account
 
@@ -93,7 +93,7 @@ account, and database rules ensure that no other account can read it.
 
 ### 3.3 Recordings — these never leave your device
 
-When a learner recites, Nūr can record their voice so a parent can listen back.
+When a learner recites, Sefyr can record their voice so a parent can listen back.
 
 **Those recordings are never uploaded — not to our servers, not to a third
 party, not anywhere.** They are written to the app's private storage on your
@@ -162,7 +162,7 @@ We think this list is as important as the one above.
 
 ## 5. Children's privacy
 
-Nūr is built for families and is designed so that a child can use it without a
+Sefyr is built for families and is designed so that a child can use it without a
 service ever learning who they are.
 
 **No child ever has an account.** A learner is a profile inside their parent's
@@ -231,7 +231,7 @@ you delete your account, both are deleted (section 9). Two things stay, because 
 
 ## 9. Your rights, and how to use them
 
-**Deletion, without asking us.** Nūr has account deletion built in. In the
+**Deletion, without asking us.** Sefyr has account deletion built in. In the
 Profile tab, open Settings, go to your account, and choose to delete it. This removes your
 account and your family's plan from our database, and wipes everything on the
 device including recordings. It cannot be undone. If your household never made

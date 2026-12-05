@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Terms of Service - Nūr
+title: Terms of Service - Sefyr
 permalink: /terms-of-service
 ---
 
 # Terms of Service
 
-**Nūr — Qur'an learning for the whole family**
+**Sefyr — Qur'an learning for the whole family**
 **Last updated: 28 November 2026**
 
 The [French version](fr/conditions-d-utilisation) of these Terms is the reference. This English text is a faithful copy of it.
@@ -17,7 +17,7 @@ The [French version](fr/conditions-d-utilisation) of these Terms is the referenc
 
 - A **parent or other adult** holds the account. Children learn inside it; they
   never hold one themselves.
-- Nūr is a **learning aid**, not a teacher, and finishing anything in it is not
+- Sefyr is a **learning aid**, not a teacher, and finishing anything in it is not
   a qualification of any kind.
 - **Your recordings are yours.** They stay on your phone and we claim no rights
   over them.
@@ -29,20 +29,20 @@ The [French version](fr/conditions-d-utilisation) of these Terms is the referenc
 ## 1. Agreement
 
 These Terms are between you and AGM Technology ("we", "us") and govern your use
-of the Nūr mobile application. By using Nūr you accept them. If you do not
+of the Sefyr mobile application. By using Sefyr you accept them. If you do not
 accept them, please do not use the app.
 
 Our [Privacy Policy](privacy-policy) forms part of these Terms.
 
 ---
 
-## 2. Who may use Nūr
+## 2. Who may use Sefyr
 
 You must be **18, or the age of majority where you live**, to create an account
 and to agree to these Terms.
 
-Children use Nūr **under a parent's or guardian's account and supervision**. A
-child cannot create an account or subscribe. To keep a child out of the account and the settings, a family switches on a PIN in Settings. If you set up Nūr for a child, you
+Children use Sefyr **under a parent's or guardian's account and supervision**. A
+child cannot create an account or subscribe. To keep a child out of the account and the settings, a family switches on a PIN in Settings. If you set up Sefyr for a child, you
 confirm that you hold parental responsibility for them and you agree to these
 Terms on their behalf.
 
@@ -50,7 +50,7 @@ Terms on their behalf.
 
 ## 3. Your account
 
-You can use Nūr without an account. If you create one:
+You can use Sefyr without an account. If you create one:
 
 - Keep your password to yourself. You are responsible for what happens under
   your account.
@@ -65,7 +65,7 @@ required to learn.
 
 ## 4. Subscriptions and payment
 
-Some parts of Nūr require a paid subscription.
+Some parts of Sefyr require a paid subscription.
 
 - **Apple or Google bills you**, through the store you installed the app from,
   under their payment terms. We never handle your card.
@@ -87,7 +87,7 @@ products, those are sold on our website under separate terms.
 
 ## 5. Religious content, and how it is reviewed
 
-Nūr teaches the Arabic script, Qur'anic recitation, stories and manners. We take
+Sefyr teaches the Arabic script, Qur'anic recitation, stories and manners. We take
 the accuracy of that content seriously, and two commitments follow from it.
 
 **We do not ship Qur'anic text, recitation, quiz questions or teaching content
@@ -108,9 +108,9 @@ correct it and, where it matters, say so. We would rather hear it than not.
 
 ---
 
-## 6. What Nūr is not
+## 6. What Sefyr is not
 
-Nūr is a learning aid. Using it, completing a unit, reaching a stage or holding
+Sefyr is a learning aid. Using it, completing a unit, reaching a stage or holding
 a streak:
 
 - is **not a qualification, ijāzah, certification or licence** of any kind;
@@ -134,7 +134,7 @@ loses them permanently.** In Settings, you can keep a recording so it is not era
 
 ---
 
-## 8. How you may use Nūr
+## 8. How you may use Sefyr
 
 Please do not:
 
@@ -175,7 +175,7 @@ time to think it over.
 
 ## 11. Availability and changes
 
-We work to keep Nūr available and correct, but we do not promise it will be
+We work to keep Sefyr available and correct, but we do not promise it will be
 uninterrupted or error-free. We may change, add or remove features, and we may
 stop offering the app. If we stop, we will give reasonable notice and will not
 charge you for a subscription period you cannot use.
@@ -184,7 +184,7 @@ charge you for a subscription period you cannot use.
 
 ## 12. Disclaimers
 
-To the fullest extent the law allows, Nūr is provided **as is**. We make no
+To the fullest extent the law allows, Sefyr is provided **as is**. We make no
 warranties beyond those that cannot be excluded, and we do not warrant that the
 app will meet any particular learning outcome.
 
@@ -197,7 +197,7 @@ live, including any statutory guarantee that cannot be waived.
 
 To the fullest extent the law allows, we are not liable for indirect,
 incidental, special or consequential loss, or for lost data or lost profits,
-arising from your use of Nūr.
+arising from your use of Sefyr.
 
 Where we are liable, our total liability is limited to the amount you paid us in
 the twelve months before the claim.
@@ -209,7 +209,7 @@ negligence, for fraud, or for anything else that cannot lawfully be excluded.
 
 ## 14. Ending these Terms
 
-You may stop using Nūr and delete your account at any time. We may end your
+You may stop using Sefyr and delete your account at any time. We may end your
 access if you materially break these Terms. Sections that by their nature should
 survive — ownership, disclaimers, liability, governing law — survive.
 
@@ -218,7 +218,7 @@ survive — ownership, disclaimers, liability, governing law — survive.
 ## 15. Changes to these Terms
 
 If we change these Terms we will update the date at the top, and we will tell
-you in the app before a material change takes effect. Continuing to use Nūr
+you in the app before a material change takes effect. Continuing to use Sefyr
 after that means you accept the change.
 
 ---

@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Politique de confidentialité - Nūr
+title: Politique de confidentialité - Sefyr
 permalink: /fr/politique-de-confidentialite
 lang: fr
 ---
 
 # Politique de confidentialité
 
-**Nūr — apprendre le Coran, pour toute la famille**
+**Sefyr — apprendre le Coran, pour toute la famille**
 **Dernière mise à jour : 28 novembre 2026**
 
 Ce texte français est la version de référence. La [version anglaise](../privacy-policy) en est une traduction fidèle.
@@ -16,9 +16,9 @@ Ce texte français est la version de référence. La [version anglaise](../priva
 
 ## En bref
 
-- **Nūr fonctionne sans compte.** Tu peux l’installer, créer ton foyer et apprendre aussi longtemps que tu veux sans rien nous donner.
+- **Sefyr fonctionne sans compte.** Tu peux l’installer, créer ton foyer et apprendre aussi longtemps que tu veux sans rien nous donner.
 - **Les enregistrements ne quittent jamais ton téléphone.** Ni vers nous, ni vers personne. Ils restent dans l’espace privé de l’appli sur ton appareil, et ne sont jamais envoyés.
-- **Un enfant n’a jamais de compte.** Seul un parent en a un. Tout ce que Nūr sait d’un enfant, c’est son parent qui l’a saisi : un prénom et un âge.
+- **Un enfant n’a jamais de compte.** Seul un parent en a un. Tout ce que Sefyr sait d’un enfant, c’est son parent qui l’a saisi : un prénom et un âge.
 - **Pas de pub. Pas d’identifiant publicitaire. Aucun pistage du comportement des enfants.** Nous n’utilisons aucun outil d’analyse qui établit le profil des gens, et nous ne le ferons jamais pour des enfants.
 - **Tu peux tout effacer depuis l’appli**, en deux touches, sans écrire à personne.
 
@@ -28,15 +28,15 @@ Le reste de ce document détaille ces cinq phrases.
 
 ## 1. Qui nous sommes
 
-Nūr est édité par AGM Technology (« nous »). Pour toute question sur cette politique, y compris une demande d’effacement de tes données, écris à **[ahmed.agoummadane@gmail.com](mailto:ahmed.agoummadane@gmail.com)**.
+Sefyr est édité par AGM Technology (« nous »). Pour toute question sur cette politique, y compris une demande d’effacement de tes données, écris à **[ahmed.agoummadane@gmail.com](mailto:ahmed.agoummadane@gmail.com)**.
 
 Au sens du Règlement général sur la protection des données (RGPD), dans l’Union européenne comme au Royaume-Uni, nous sommes le responsable du traitement des informations décrites ci-dessous.
 
 ---
 
-## 2. Nūr fonctionne sans compte
+## 2. Sefyr fonctionne sans compte
 
-Ce point mérite sa propre section. Nūr fonctionne d’abord hors ligne : la progression de ton foyer vit sur ton téléphone, et l’appli est complète sans serveur.
+Ce point mérite sa propre section. Sefyr fonctionne d’abord hors ligne : la progression de ton foyer vit sur ton téléphone, et l’appli est complète sans serveur.
 
 Si tu ne crées jamais de compte :
 
@@ -57,9 +57,9 @@ Un compte existe pour une seule raison : permettre à un nouveau téléphone de
 | Ton adresse e-mail | Identifier ton compte et te permettre de te reconnecter | Supabase |
 | Ton mot de passe | Protéger le compte. Nous ne le voyons jamais : notre fournisseur d’authentification le hache avant de le stocker | Supabase |
 
-Si tu te connectes plutôt avec Apple ou Google, nous recevons ce que ce fournisseur nous transmet. Apple nous transmet une adresse e-mail et un identifiant de compte. Google nous transmet aussi le nom de ton compte Google et l’adresse de sa photo de profil : Supabase les garde avec ton compte, et Nūr ne s’en sert jamais. Si tu utilises **Masquer mon adresse e-mail** d’Apple, nous recevons une adresse relais, jamais ta vraie adresse. Ni l’un ni l’autre ne nous transmet ton mot de passe.
+Si tu te connectes plutôt avec Apple ou Google, nous recevons ce que ce fournisseur nous transmet. Apple nous transmet une adresse e-mail et un identifiant de compte. Google nous transmet aussi le nom de ton compte Google et l’adresse de sa photo de profil : Supabase les garde avec ton compte, et Sefyr ne s’en sert jamais. Si tu utilises **Masquer mon adresse e-mail** d’Apple, nous recevons une adresse relais, jamais ta vraie adresse. Ni l’un ni l’autre ne nous transmet ton mot de passe.
 
-Si tu te connectes avec Apple, nous gardons aussi un jeton qu’Apple nous remet, dans un endroit que l’appli ne peut pas lire. Il ne sert qu’à une chose : quand tu supprimes ton compte, nous le renvoyons à Apple pour que Nūr disparaisse de ta liste « Se connecter avec Apple ». Il est effacé avec ton compte.
+Si tu te connectes avec Apple, nous gardons aussi un jeton qu’Apple nous remet, dans un endroit que l’appli ne peut pas lire. Il ne sert qu’à une chose : quand tu supprimes ton compte, nous le renvoyons à Apple pour que Sefyr disparaisse de ta liste « Se connecter avec Apple ». Il est effacé avec ton compte.
 
 ### 3.2 Le plan de ton foyer — seulement si tu as un compte
 
@@ -79,7 +79,7 @@ C’est la liste complète. Elle est stockée comme un seul document qui apparti
 
 ### 3.3 Les enregistrements — ils ne quittent jamais ton appareil
 
-Quand un apprenant récite, Nūr peut enregistrer sa voix pour qu’un parent puisse la réécouter.
+Quand un apprenant récite, Sefyr peut enregistrer sa voix pour qu’un parent puisse la réécouter.
 
 **Ces enregistrements ne sont jamais envoyés : ni à nos serveurs, ni à un tiers, nulle part.** Ils sont écrits dans l’espace privé de l’appli sur ton téléphone, et ils y restent. Notre base de données n’a aucune table, aucune colonne et aucun espace de stockage qui pourrait en contenir un. C’est voulu, et c’est ainsi qu’elle est construite.
 
@@ -126,7 +126,7 @@ Cette liste compte autant que la précédente.
 
 ## 5. La vie privée des enfants
 
-Nūr est fait pour les familles, et conçu pour qu’un enfant puisse l’utiliser sans qu’aucun service n’apprenne jamais qui il est.
+Sefyr est fait pour les familles, et conçu pour qu’un enfant puisse l’utiliser sans qu’aucun service n’apprenne jamais qui il est.
 
 **Un enfant n’a jamais de compte.** Un apprenant est un profil dans le foyer de son parent, pas un identifiant de connexion. Seul un parent peut créer un compte. Une famille peut verrouiller les réglages, les enregistrements et les commandes du compte par un code PIN, qu’elle active dans les Réglages.
 
@@ -180,7 +180,7 @@ Nous gardons ton compte et son plan **aussi longtemps que ton compte existe**. Q
 
 ## 9. Tes droits, et comment les exercer
 
-**L’effacement, sans rien nous demander.** La suppression du compte est intégrée à Nūr. Dans l’onglet Profil, ouvre les Réglages, va dans ton compte, et choisis de le fermer. Cela supprime ton compte et le plan de ton foyer de notre base de données, et efface tout sur l’appareil, enregistrements compris. C’est irréversible. Si ton foyer n’a jamais créé de compte, la même commande efface quand même l’appareil. C’est le chemin principal. Sans l’appli, tu peux aussi demander la suppression par e-mail (plus bas), depuis l’adresse de ton compte.
+**L’effacement, sans rien nous demander.** La suppression du compte est intégrée à Sefyr. Dans l’onglet Profil, ouvre les Réglages, va dans ton compte, et choisis de le fermer. Cela supprime ton compte et le plan de ton foyer de notre base de données, et efface tout sur l’appareil, enregistrements compris. C’est irréversible. Si ton foyer n’a jamais créé de compte, la même commande efface quand même l’appareil. C’est le chemin principal. Sans l’appli, tu peux aussi demander la suppression par e-mail (plus bas), depuis l’adresse de ton compte.
 
 Deux choses à savoir avant de l’utiliser :
 

@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Nūr — Legal
+title: Sefyr — Legal
 ---
 
-# Nūr — Qur'an learning for the whole family
+# Sefyr — Qur'an learning for the whole family
 
 ## Legal documents
 
@@ -15,7 +15,7 @@ The French versions are the reference; these English texts are faithful copies.
 
 ## The short version
 
-Nūr works without an account. Nothing about anyone in your household is required
+Sefyr works without an account. Nothing about anyone in your household is required
 to use it.
 
 Recitation recordings **never leave your phone** — not to us, not to

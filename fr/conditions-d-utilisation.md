@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Conditions d’utilisation - Nūr
+title: Conditions d’utilisation - Sefyr
 permalink: /fr/conditions-d-utilisation
 lang: fr
 ---
 
 # Conditions d’utilisation
 
-**Nūr — apprendre le Coran, pour toute la famille**
+**Sefyr — apprendre le Coran, pour toute la famille**
 **Dernière mise à jour : 28 novembre 2026**
 
 Ce texte français est la version de référence. La [version anglaise](../terms-of-service) en est une traduction fidèle.
@@ -17,7 +17,7 @@ Ce texte français est la version de référence. La [version anglaise](../terms
 ## En bref
 
 - C’est **un parent ou un autre adulte** qui tient le compte. Les enfants apprennent à l’intérieur ; ils n’en ont jamais un à eux.
-- Nūr est **une aide à l’apprentissage**, pas un enseignant, et y terminer quoi que ce soit n’est un diplôme d’aucune sorte.
+- Sefyr est **une aide à l’apprentissage**, pas un enseignant, et y terminer quoi que ce soit n’est un diplôme d’aucune sorte.
 - **Tes enregistrements t’appartiennent.** Ils restent sur ton téléphone, et nous ne revendiquons aucun droit sur eux.
 - Les abonnements sont facturés par **Apple ou Google**, et c’est là que tu les résilies.
 - Tu peux **supprimer ton compte et tout ce qu’il contient** depuis l’appli.
@@ -26,23 +26,23 @@ Ce texte français est la version de référence. La [version anglaise](../terms
 
 ## 1. Accord
 
-Ces Conditions sont conclues entre toi et AGM Technology (« nous ») et régissent ton utilisation de l’application mobile Nūr. En utilisant Nūr, tu les acceptes. Si tu ne les acceptes pas, n’utilise pas l’appli.
+Ces Conditions sont conclues entre toi et AGM Technology (« nous ») et régissent ton utilisation de l’application mobile Sefyr. En utilisant Sefyr, tu les acceptes. Si tu ne les acceptes pas, n’utilise pas l’appli.
 
 Notre [Politique de confidentialité](politique-de-confidentialite) fait partie de ces Conditions.
 
 ---
 
-## 2. Qui peut utiliser Nūr
+## 2. Qui peut utiliser Sefyr
 
 Tu dois avoir **18 ans, ou l’âge de la majorité là où tu vis**, pour créer un compte et accepter ces Conditions.
 
-Les enfants utilisent Nūr **dans le compte et sous la surveillance d’un parent ou d’un tuteur**. Un enfant ne peut pas créer de compte ni s’abonner. Pour qu’un enfant n’atteigne pas le compte ni les réglages, une famille active un code PIN dans les Réglages. Si tu installes Nūr pour un enfant, tu confirmes que tu exerces l’autorité parentale à son égard, et tu acceptes ces Conditions en son nom.
+Les enfants utilisent Sefyr **dans le compte et sous la surveillance d’un parent ou d’un tuteur**. Un enfant ne peut pas créer de compte ni s’abonner. Pour qu’un enfant n’atteigne pas le compte ni les réglages, une famille active un code PIN dans les Réglages. Si tu installes Sefyr pour un enfant, tu confirmes que tu exerces l’autorité parentale à son égard, et tu acceptes ces Conditions en son nom.
 
 ---
 
 ## 3. Ton compte
 
-Tu peux utiliser Nūr sans compte. Si tu en crées un :
+Tu peux utiliser Sefyr sans compte. Si tu en crées un :
 
 - Garde ton mot de passe pour toi. Tu es responsable de ce qui se passe sous ton compte.
 - Donne-nous une adresse où tu reçois vraiment tes e-mails, pour pouvoir récupérer l’accès.
@@ -54,7 +54,7 @@ Un compte existe pour qu’un nouveau téléphone puisse retrouver la progressio
 
 ## 4. Abonnements et paiement
 
-Certaines parties de Nūr demandent un abonnement payant.
+Certaines parties de Sefyr demandent un abonnement payant.
 
 - **C’est Apple ou Google qui te facture**, par la boutique où tu as installé l’appli, selon leurs conditions de paiement. Nous ne touchons jamais à ta carte.
 - Un abonnement **se renouvelle automatiquement** jusqu’à ce que tu le résilies. Résilie-le dans les réglages de ton compte Apple ou Google, pas auprès de nous, car nous ne pouvons pas le résilier à ta place.
@@ -68,7 +68,7 @@ Rien d’autre n’est vendu dans l’appli. Quand l’appli renvoie vers des li
 
 ## 5. Le contenu religieux, et comment il est relu
 
-Nūr enseigne l’écriture arabe, la récitation du Coran, des histoires et le bon comportement. Nous prenons l’exactitude de ce contenu au sérieux, et deux engagements en découlent.
+Sefyr enseigne l’écriture arabe, la récitation du Coran, des histoires et le bon comportement. Nous prenons l’exactitude de ce contenu au sérieux, et deux engagements en découlent.
 
 **Nous ne publions aucun texte coranique, aucune récitation, aucune question ni aucun contenu d’enseignement que des savants qualifiés n’ont pas relu.** Cette relecture a lieu avant la publication, et elle couvre les passages en arabe, leurs translittérations et les questions posées à leur sujet.
 
@@ -80,9 +80,9 @@ L’audio de récitation est le murattal du Cheikh Maḥmūd Khalīl al-Ḥuṣa
 
 ---
 
-## 6. Ce que Nūr n’est pas
+## 6. Ce que Sefyr n’est pas
 
-Nūr est une aide à l’apprentissage. L’utiliser, terminer une unité, atteindre une étape ou tenir une série :
+Sefyr est une aide à l’apprentissage. L’utiliser, terminer une unité, atteindre une étape ou tenir une série :
 
 - n’est **pas un diplôme, une ijāza, une certification ni une habilitation** d’aucune sorte ;
 - ne fait **pas** de qui que ce soit un ḥāfiẓ ou un qāriʾ ;
@@ -100,7 +100,7 @@ Comme ils ne vivent que sur ton téléphone, **perdre, réinitialiser ou remplac
 
 ---
 
-## 8. Comment tu peux utiliser Nūr
+## 8. Comment tu peux utiliser Sefyr
 
 Merci de ne pas :
 
@@ -132,13 +132,13 @@ Tu peux supprimer ton compte depuis l’appli : dans l’onglet Profil, ouvre l
 
 ## 11. Disponibilité et changements
 
-Nous travaillons à garder Nūr disponible et juste, mais nous ne promettons pas qu’il fonctionnera sans interruption ni sans erreur. Nous pouvons modifier, ajouter ou retirer des fonctions, et nous pouvons cesser de proposer l’appli. Si nous arrêtons, nous te préviendrons dans un délai raisonnable, et nous ne te facturerons pas une période d’abonnement que tu ne peux pas utiliser.
+Nous travaillons à garder Sefyr disponible et juste, mais nous ne promettons pas qu’il fonctionnera sans interruption ni sans erreur. Nous pouvons modifier, ajouter ou retirer des fonctions, et nous pouvons cesser de proposer l’appli. Si nous arrêtons, nous te préviendrons dans un délai raisonnable, et nous ne te facturerons pas une période d’abonnement que tu ne peux pas utiliser.
 
 ---
 
 ## 12. Garanties
 
-Dans toute la mesure permise par la loi, Nūr est fourni **en l’état**. Nous ne donnons aucune garantie au-delà de celles qui ne peuvent pas être exclues, et nous ne garantissons pas que l’appli atteindra un résultat d’apprentissage particulier.
+Dans toute la mesure permise par la loi, Sefyr est fourni **en l’état**. Nous ne donnons aucune garantie au-delà de celles qui ne peuvent pas être exclues, et nous ne garantissons pas que l’appli atteindra un résultat d’apprentissage particulier.
 
 Rien dans ces Conditions ne limite tes droits de consommateur selon la loi du pays où tu vis, y compris toute garantie légale à laquelle on ne peut pas renoncer.
 
@@ -146,7 +146,7 @@ Rien dans ces Conditions ne limite tes droits de consommateur selon la loi du pa
 
 ## 13. Responsabilité
 
-Dans toute la mesure permise par la loi, nous ne sommes pas responsables des pertes indirectes, accessoires, particulières ou consécutives, ni des pertes de données ou de profits, qui découleraient de ton utilisation de Nūr.
+Dans toute la mesure permise par la loi, nous ne sommes pas responsables des pertes indirectes, accessoires, particulières ou consécutives, ni des pertes de données ou de profits, qui découleraient de ton utilisation de Sefyr.
 
 Quand notre responsabilité est engagée, elle est limitée au montant que tu nous as payé au cours des douze mois précédant la réclamation.
 
@@ -156,13 +156,13 @@ Cette section n’exclut pas la responsabilité en cas de décès ou de dommage 
 
 ## 14. Fin de ces Conditions
 
-Tu peux arrêter d’utiliser Nūr et supprimer ton compte à tout moment. Nous pouvons mettre fin à ton accès si tu enfreins ces Conditions de façon importante. Les sections qui, par nature, doivent survivre — propriété, garanties, responsabilité, droit applicable — survivent.
+Tu peux arrêter d’utiliser Sefyr et supprimer ton compte à tout moment. Nous pouvons mettre fin à ton accès si tu enfreins ces Conditions de façon importante. Les sections qui, par nature, doivent survivre — propriété, garanties, responsabilité, droit applicable — survivent.
 
 ---
 
 ## 15. Modifications de ces Conditions
 
-Si nous modifions ces Conditions, nous mettrons à jour la date en haut de la page, et nous te le dirons dans l’appli avant qu’une modification importante ne s’applique. Continuer à utiliser Nūr ensuite signifie que tu acceptes la modification.
+Si nous modifions ces Conditions, nous mettrons à jour la date en haut de la page, et nous te le dirons dans l’appli avant qu’une modification importante ne s’applique. Continuer à utiliser Sefyr ensuite signifie que tu acceptes la modification.
 
 ---
 

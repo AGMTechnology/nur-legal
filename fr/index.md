@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Nūr — Documents légaux
+title: Sefyr — Documents légaux
 permalink: /fr/
 lang: fr
 ---
 
-# Nūr — apprendre le Coran, pour toute la famille
+# Sefyr — apprendre le Coran, pour toute la famille
 
 ## Documents légaux
 
@@ -16,7 +16,7 @@ Ces textes français sont les versions de référence. Les versions anglaises en
 
 ## En bref
 
-Nūr fonctionne sans compte. Rien sur personne de ton foyer n’est demandé pour l’utiliser.
+Sefyr fonctionne sans compte. Rien sur personne de ton foyer n’est demandé pour l’utiliser.
 
 Les enregistrements de récitation **ne quittent jamais ton téléphone** : ni vers nous, ni vers personne. Pas de pub, pas d’identifiant publicitaire, et aucun pistage du comportement des enfants. Un enfant n’a jamais de compte ; seul un parent en a un.
 
